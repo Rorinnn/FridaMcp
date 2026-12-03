@@ -12,7 +12,7 @@ Windows x64 原生 Rust Frida MCP 服务，支持带 Bearer Token 的 Streamable
 
 ## 启动
 
-双击 `FridaMcp.exe` 启动，默认监听 `0.0.0.0:18779`，可用 `--host` 和 `--port` 修改。
+双击 `FridaMcp.exe`，确认 UAC 提权后启动，默认监听 `0.0.0.0:18779`，可用 `--host` 和 `--port` 修改。
 
 客户端连接 `http://服务器IP:18779/mcp`，携带 `Authorization: Bearer <Token>`。Token 在启动时的控制台中显示。
 

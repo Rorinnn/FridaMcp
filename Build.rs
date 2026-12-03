@@ -76,6 +76,8 @@ fn main() -> Result<(), Box<dyn Error>> {
     println!("cargo:rustc-link-lib=static=frida-core");
     println!("cargo:rustc-link-arg-bin=FridaMcp=/NOEXP");
     println!("cargo:rustc-link-arg-bin=FridaMcp=/NOIMPLIB");
+    println!("cargo:rustc-link-arg-bin=FridaMcp=/MANIFEST:EMBED");
+    println!("cargo:rustc-link-arg-bin=FridaMcp=/MANIFESTUAC:level='requireAdministrator'");
     if env::var("PROFILE")? == "release" {
         println!("cargo:rustc-link-arg-bin=FridaMcp=/DEBUG:NONE");
     }
